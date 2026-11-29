@@ -745,7 +745,7 @@ body {
     transform: scale(0.42);
     transform-origin: top left;
     margin: 0;
-    margin-bottom: -640px;
+    margin-bottom: -705px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   }
 }
