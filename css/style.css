@@ -745,13 +745,11 @@ body {
   .a4-sheet {
     position: relative !important;
     left: 0 !important;
-    right: auto !important;
     width: 794px !important;
     min-height: 1123px !important;
-    transform: scale(0.46) !important;
+    transform: scale(calc((100vw - 48px) / 794)) !important;
     transform-origin: top left !important;
     margin: 0 !important;
-    margin-bottom: -630px !important;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: -620px !important;
   }
 }
