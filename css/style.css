@@ -743,7 +743,7 @@ body {
     width: 794px;
     min-height: 1123px;
     transform: scale(0.43);
-    transform-origin: top center;
+    transform-origin: top left;
     margin: 0 auto;
     margin-bottom: -630px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
