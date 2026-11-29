@@ -1,0 +1,36 @@
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+body {
+  background: #ffffff !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.no-print,
+#auth-view,
+.topbar,
+.preview-toolbar {
+  display: none !important;
+}
+
+.container,
+.paper-scroll-wrapper {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.a4-sheet {
+  width: 100% !important;
+  min-height: auto !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
