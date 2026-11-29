@@ -740,9 +740,12 @@ body {
   }
 
   .a4-sheet {
-    /* Perkiraan lebar layar HP ~360-430px vs lebar A4 ~794px */
-    zoom: 0.45;
-    margin: 0 auto;
+    width: 794px;
+    min-height: 1123px;
+    transform: scale(0.42);
+    transform-origin: top left;
+    margin: 0;
+    margin-bottom: -640px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   }
 }
