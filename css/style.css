@@ -735,25 +735,23 @@ body {
 /* ==================== PREVIEW A4 NYAMAN DI HP ==================== */
 @media screen and (max-width: 767px) {
   .card {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding: 12px;
   }
 
   .paper-scroll-wrapper {
     width: 100%;
     overflow-x: hidden;
-    padding-bottom: 8px;
+    padding-bottom: 4px;
   }
 
   .a4-sheet {
     width: 794px;
-    min-height: 1123px;
-    transform: scale(0.40);
+    min-height: auto;
+    padding: 10mm 12mm;
+    transform: scale(0.41);
     transform-origin: top left;
-    margin-top: 0;
-    margin-right: 0;
-    margin-bottom: -665px;
-    margin-left: 0;
+    margin: 0;
+    margin-bottom: -640px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   }
 }
